@@ -1,7 +1,6 @@
 # Orchestrator Setup
 
 This document outlines the steps to set up and run the Orchestrator along with its associated microservices using Docker Compose.
-
 ## Prerequisites
 
 1. Clone the following repositories:
@@ -125,3 +124,5 @@ docker load -i database.tar
   ```bash
   docker compose up -d --build
   ```
+# ETL sequence diagram
+![](https://github.com/CPNV-ES-BI1-RIA2-ETL-INTERNAL-SOURCE/ORCHESTRATOR/blob/develop/diagrams/orchestrator.png)
